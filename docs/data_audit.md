@@ -18,6 +18,12 @@ The dissertation was submitted to Mahatma Gandhi University and acknowledges Man
 | [methodology.md](methodology.md) | Pages 27, 29–39, 41–55 | Tools, procedures and selected reported parameters |
 | [README.md](../README.md) | Abstract and results | Project summary and highlighted result |
 
+## KEGG target-selection rationale
+
+The author clarifies that KEGG pathway review informed target selection: BACE1 was selected because no alternative route was identified in the pathway context examined for the beta-secretase-dependent APP cleavage step. The dissertation's pathway discussion on printed page 19 records the phrase "with no other alternative pathway" while describing the role of BACE1 in APP processing.
+
+The KEGG map ID and original pathway screenshot are not present in the supplied dissertation text. This repository records the author's clarification without inventing a pathway accession or overstating the statement as a universal biological fact.
+
 ## Source inconsistencies and cautions
 
 1. **Ligand ID in interaction narrative:** Printed page 55 names ZINC001772602873 in the sentence describing contacts. The abstract (page 6), figure captions (pages 56–59), and Table 12 heading (page 59) identify ZINC000068205977. The interaction table is transcribed under its table/caption association, but the narrative conflict remains unresolved.
