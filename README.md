@@ -127,12 +127,3 @@ A docking score alone does not establish inhibitor activity. Experimental bioche
 M. K. Aysha Meharin, *Understanding the Molecular Mechanisms and Therapeutic Potential of β-Secretase in Alzheimer's Disease: A Pathway towards Novel Treatment Strategies*, BSc Bioinformatics dissertation submitted to Mahatma Gandhi University. The dissertation acknowledges Manna Biotech, Hyderabad, and project guidance from Dr. Manne Munikumar.
 
 See the dissertation's abstract and methods/results sections for the source of the reported values. The complete dissertation is not included in this public repository.
-
-
-## Supplementary molecular visualizations
-
-Two additional screenshots were supplied separately from the numbered dissertation figures. They are preserved as supplementary molecular visualizations. The exact docking session, ligand identity and pose are not confirmed, so these images are not assigned a numbered dissertation figure or attributed to a specific ZINC compound.
-
-![Supplementary molecular structure overview](figures/supplementary/supplementary_structure_overview.webp)
-
-![Supplementary binding-site close-up](figures/supplementary/supplementary_binding_site_closeup.webp)
