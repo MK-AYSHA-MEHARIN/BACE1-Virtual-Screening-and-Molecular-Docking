@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="600" viewBox="0 0 980 600" role="img" aria-labelledby="title desc">
+  <title id="title">Reported top ten BACE1 docking rows</title>
+  <desc id="desc">Horizontal bars show binding affinity values copied from dissertation Table 13. More negative values are shown with longer bars.</desc>
+  <rect width="980" height="600" fill="#ffffff"/>
+  <text x="40" y="48" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#172033">Reported top 10 docking rows</text>
+  <text x="40" y="76" font-family="Arial, sans-serif" font-size="14" fill="#4b5563">AutoDock Vina affinity (kcal/mol) • transcribed from dissertation Table 13</text>
+  <text x="40" y="108" font-family="Arial, sans-serif" font-size="12" fill="#6b7280">More negative score = lower (better) score within this reported docking ranking; not proof of activity.</text>
+  <line x1="235" y1="132" x2="235" y2="530" stroke="#9ca3af" stroke-width="1"/>
+  <g font-family="Arial, sans-serif" font-size="14" fill="#1f2937">
+    <text x="40" y="164">1  ZINC000068205977</text><text x="40" y="202">2  ZINC000043171643</text>
+    <text x="40" y="240">3  ZINC000299854237</text><text x="40" y="278">4  ZINC000049088916</text>
+    <text x="40" y="316">5  ZINC000299854180</text><text x="40" y="354">6  ZINC000299854118</text>
+    <text x="40" y="392">7  ZINC000049088915</text><text x="40" y="430">8  ZINC000101344273</text>
+    <text x="40" y="468">9  ZINC000049088916</text><text x="40" y="506">10 ZINC000043171643</text>
+  </g>
+  <g fill="#315a83">
+    <rect x="235" y="145" width="550" height="24" rx="4"/><rect x="235" y="183" width="514" height="24" rx="4"/>
+    <rect x="235" y="221" width="514" height="24" rx="4"/><rect x="235" y="259" width="441" height="24" rx="4"/>
+    <rect x="235" y="297" width="441" height="24" rx="4"/><rect x="235" y="335" width="404" height="24" rx="4"/>
+    <rect x="235" y="373" width="367" height="24" rx="4"/><rect x="235" y="411" width="330" height="24" rx="4"/>
+    <rect x="235" y="449" width="257" height="24" rx="4"/><rect x="235" y="487" width="257" height="24" rx="4"/>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#172033">
+    <text x="797" y="163">−11.4</text><text x="761" y="201">−11.3</text><text x="761" y="239">−11.3</text>
+    <text x="688" y="277">−11.1</text><text x="688" y="315">−11.1</text><text x="651" y="353">−11.0</text>
+    <text x="614" y="391">−10.9</text><text x="577" y="429">−10.8</text><text x="504" y="467">−10.7</text><text x="504" y="505">−10.7</text>
+  </g>
+  <line x1="40" y1="548" x2="940" y2="548" stroke="#e5e7eb"/>
+  <text x="40" y="574" font-family="Arial, sans-serif" font-size="12" fill="#6b7280">Duplicate ZINC identifiers and rows are retained as printed in the source table.</text>
+</svg>
