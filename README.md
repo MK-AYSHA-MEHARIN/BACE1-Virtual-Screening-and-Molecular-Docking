@@ -1,2 +1,67 @@
-# BACE1-Virtual-Screening-and-Molecular-Docking
-In-silico analysis and molecular docking of potential BACE1 inhibitors for Alzheimer's disease.
+# BACE1 Virtual Screening and Molecular Docking
+
+**A computational drug-discovery study of potential beta-secretase 1 (BACE1) inhibitors in the context of Alzheimer's disease.**
+
+This repository documents methods and selected results from the author's BSc Bioinformatics dissertation, *Understanding the Molecular Mechanisms and Therapeutic Potential of β-Secretase in Alzheimer's Disease: A Pathway towards Novel Treatment Strategies*. It is a portfolio presentation of the reported academic work; the original docking calculations have not yet been independently rerun here.
+
+## Project overview
+
+| Item | Reported information |
+|---|---|
+| Target | Beta-secretase 1 (BACE1) |
+| UniProt accession | [P56817](https://www.uniprot.org/uniprotkb/P56817/entry) |
+| Structure identifier | [PDB 4B05](https://www.rcsb.org/structure/4B05) |
+| Compounds reported screened | 525 |
+| Docking environment | PyRx / AutoDock Vina |
+| Visualization | BIOVIA Discovery Studio 2024 |
+| Best reported docking affinity | −11.4 kcal/mol |
+| Top-ranked reported compound | ZINC000068205977 |
+
+> **Scientific interpretation:** A docking score is a computational scoring estimate. It does not prove biochemical inhibition, safety, efficacy, or clinical benefit. The reported compound is a computationally prioritized hit, not a validated drug.
+
+## Objectives
+
+1. Analyze BACE1 protein sequence and physicochemical characteristics.
+2. Examine secondary structure, motifs, patterns and domains.
+3. Perform protein sequence similarity search, multiple sequence alignment and phylogenetic analysis.
+4. Retrieve and inspect the BACE1 structural model/reference structure.
+5. Conduct virtual screening and molecular docking of candidate compounds.
+6. Visualize and inspect protein–ligand interactions.
+
+## Reported workflow
+
+~~~mermaid
+flowchart TD
+    A[Retrieve BACE1 sequence: UniProt P56817] --> B[Sequence and proteomic analysis]
+    B --> C[BLASTP / PDB structure reference: 4B05]
+    C --> D[Multiple sequence alignment and phylogeny]
+    D --> E[Protein preparation and binding-site inspection]
+    F[Reference inhibitors and medicines] --> G[Compound collection using PubChem and ZINC]
+    E --> H[Virtual screening and docking in PyRx / AutoDock Vina]
+    G --> H
+    H --> I[Rank reported docking poses]
+    I --> J[Visualize interactions in Discovery Studio]
+    J --> K[Prioritize candidates for experimental follow-up]
+~~~
+
+This diagram summarizes the methods described in the dissertation. It is not an executable pipeline.
+
+## Key reported result
+
+The dissertation abstract and docking table identify **ZINC000068205977** as the top-ranked compound, with a reported AutoDock Vina binding affinity of **−11.4 kcal/mol**.
+
+The ten rows reported in dissertation Table 13 and the contacts reported in Table 12 will be transcribed into separate CSV files. Original raw docking outputs have not yet been supplied.
+
+## Reproducibility and limitations
+
+The current portfolio repository is documentation-first. To reproduce the exact historical screen, we still need the original receptor and ligand input files, prepared PDBQT files, PyRx project/session, AutoDock Vina configuration/logs, and complete scores for the 525-compound library.
+
+Any new scripts or reruns added later will be labelled as a reconstruction or follow-up analysis, not as software used in the original internship/project.
+
+A docking score alone does not establish inhibitor activity. Experimental biochemical and biological validation would be required to test the reported candidate.
+
+## Source
+
+M. K. Aysha Meharin, *Understanding the Molecular Mechanisms and Therapeutic Potential of β-Secretase in Alzheimer's Disease: A Pathway towards Novel Treatment Strategies*, BSc Bioinformatics dissertation submitted to Mahatma Gandhi University. The dissertation acknowledges Manna Biotech, Hyderabad, and project guidance from Dr. Manne Munikumar.
+
+See the dissertation's abstract and methods/results sections for the source of the reported values. The complete dissertation is not included in this public repository.
