@@ -1,0 +1,7 @@
+interaction_pair_as_transcribed,ligand_identifier_association,distance_angstrom,category_as_reported,interaction_type_as_reported
+UNK1:HN — A:ASP32:OD2,"Table 12 title/caption associates figure with ZINC000068205977; page 55 narrative separately mentions ZINC001772602873",2.01197,Hydrogen Bond,Conventional Hydrogen Bond
+UNK1:H — A:ASP32:OD1,"Table 12 title/caption associates figure with ZINC000068205977; page 55 narrative separately mentions ZINC001772602873",2.5888,Hydrogen Bond,Conventional Hydrogen Bond
+UNK1:H — A:ASP228:OD1,"Table 12 title/caption associates figure with ZINC000068205977; page 55 narrative separately mentions ZINC001772602873",2.361,Hydrogen Bond,Conventional Hydrogen Bond
+UNK1:C — A:GLY11:O,"Table 12 title/caption associates figure with ZINC000068205977; page 55 narrative separately mentions ZINC001772602873",3.51772,Hydrogen Bond,Carbon Hydrogen Bond
+A:ASP228:OD2 — UNK1:F,"Table 12 title/caption associates figure with ZINC000068205977; page 55 narrative separately mentions ZINC001772602873",2.81564,Halogen,Halogen (Fluorine)
+A:TYR71 — UNK1,"Table 12 title/caption associates figure with ZINC000068205977; page 55 narrative separately mentions ZINC001772602873",5.35595,Hydrophobic,Pi-Alkyl
