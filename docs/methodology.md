@@ -2,6 +2,12 @@
 
 This document organizes the methods described in the author's BSc Bioinformatics dissertation. It records what the source says; it does not claim that each historical computation has been independently repeated.
 
+## 0. Pathway-based target selection (KEGG review)
+
+The author clarifies that KEGG pathway review was used during target selection. In the pathway context examined for the project, no alternative route was identified for the beta-secretase-dependent APP cleavage step; BACE1 was therefore selected as the docking target. The dissertation's pathway discussion on printed page 19 states that BACE1 is involved in APP cleavage to form sAPPβ and CTFβ, which is then processed by gamma-secretase to produce Aβ40/Aβ42.
+
+This is the project's original rationale, not a general assertion that BACE1 is the only biological route in every form of APP processing. The supplied dissertation text does not state a KEGG map identifier or reproduce the KEGG diagram, so this section records the author's clarification. The exact pathway ID or source screenshot can be added if recovered.
+
 ## 1. BACE1 sequence retrieval
 
 - Target protein: beta-secretase 1 (BACE1).
