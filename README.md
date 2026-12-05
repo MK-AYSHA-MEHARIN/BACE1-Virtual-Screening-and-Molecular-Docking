@@ -50,7 +50,69 @@ This diagram summarizes the methods described in the dissertation. It is not an 
 
 The dissertation abstract and docking table identify **ZINC000068205977** as the top-ranked compound, with a reported AutoDock Vina binding affinity of **−11.4 kcal/mol**.
 
-The ten rows reported in dissertation Table 13 and the contacts reported in Table 12 will be transcribed into separate CSV files. Original raw docking outputs have not yet been supplied.
+The ten rows reported in dissertation Table 13 and the contacts reported in Table 12 are transcribed into separate CSV files. Original raw docking outputs have not yet been supplied.
+
+## Original dissertation result figures
+
+The figures below are the original images extracted from the supplied dissertation. They are displayed directly in this README.
+
+### Protein sequence and proteomic analysis
+
+**Figure 1 — SOPMA secondary-structure probability plot**
+
+![Figure 1 — SOPMA secondary-structure probability plot](figures/figure_01_sopma_secondary_structure.jpg)
+
+**Figure 2 — GOR secondary-structure prediction**
+
+![Figure 2 — GOR secondary-structure prediction](figures/figure_02_gor_secondary_structure.jpg)
+
+**Figure 3 — Motif prediction**
+
+![Figure 3 — Motif prediction](figures/figure_03_motif_prediction.jpg)
+
+**Figure 4 — Sequence similarity of selected species**
+
+![Figure 4 — Sequence similarity of selected species](figures/figure_04_sequence_similarity.jpg)
+
+**Figure 5 — Clustal Omega phylogram**
+
+![Figure 5 — Clustal Omega phylogram](figures/figure_05_clustal_omega_phylogram.jpg)
+
+### Structure visualization and validation
+
+**Figure 6 — BACE1 structure with ligand**
+
+![Figure 6 — BACE1 structure with ligand](figures/figure_06_bace1_structure_with_ligand.jpg)
+
+**Figure 7 — Ramachandran plot**
+
+![Figure 7 — Ramachandran plot](figures/figure_07_ramachandran_plot.jpg)
+
+**Figure 8 — Ligand–protein interaction**
+
+![Figure 8 — Ligand–protein interaction](figures/figure_08_ligand_protein_interaction.jpg)
+
+### Virtual screening and docking results
+
+**Figure 9 — 3D structure of the selected ligand ZINC000068205977**
+
+![Figure 9 — 3D structure of ZINC000068205977](figures/figure_09_top_ligand_3d_structure.jpg)
+
+**Figure 10 — Docking representation of ZINC000068205977 with BACE1 (PDB 4B05)**
+
+![Figure 10 — Docking representation of ZINC000068205977 with BACE1](figures/figure_10_docking_representation.jpg)
+
+**Figure 11 — Closer view of the docking representation**
+
+![Figure 11 — Closer view of the docking representation](figures/figure_11_closeup_docking_representation.jpg)
+
+**Figure 12 — Hydrophobicity of the protein–ligand complex**
+
+![Figure 12 — Hydrophobicity of the protein–ligand complex](figures/figure_12_protein_ligand_hydrophobicity.jpg)
+
+**Figure 13 — 2D interaction of BACE1 with ZINC000068205977**
+
+![Figure 13 — 2D interaction of BACE1 with ZINC000068205977](figures/figure_13_2d_protein_ligand_interaction.jpg)
 
 ## Reproducibility and limitations
 
