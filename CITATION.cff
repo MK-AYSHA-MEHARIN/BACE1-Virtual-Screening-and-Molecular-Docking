@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "Please cite the original dissertation when reusing the transcribed project results."
+title: "BACE1 Virtual Screening and Molecular Docking"
+authors:
+  - family-names: "M. K."
+    given-names: "Aysha Meharin"
+version: "1.0.0"
