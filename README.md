@@ -127,3 +127,19 @@ A docking score alone does not establish inhibitor activity. Experimental bioche
 M. K. Aysha Meharin, *Understanding the Molecular Mechanisms and Therapeutic Potential of β-Secretase in Alzheimer's Disease: A Pathway towards Novel Treatment Strategies*, BSc Bioinformatics dissertation submitted to Mahatma Gandhi University. The dissertation acknowledges Manna Biotech, Hyderabad, and project guidance from Dr. Manne Munikumar.
 
 See the dissertation's abstract and methods/results sections for the source of the reported values. The complete dissertation is not included in this public repository.
+
+## Supplementary molecular visualizations
+
+These two additional PNG screenshots were supplied separately from the numbered dissertation figures. They are retained as supplementary project visuals and displayed at their original PNG resolution. The exact docking session and ligand identifier are not available in the image files, so no specific compound is attributed to them.
+
+### Supplementary view 1 — Overall BACE1 molecular structure
+
+![Overall BACE1 molecular structure](figures/supplementary_bace1_structure_overview.png)
+
+This overview shows the molecular model in a full-structure view. It provides context for the overall arrangement of the protein model and the location of the region examined more closely in the following image.
+
+### Supplementary view 2 — Close-up of the molecular binding region
+
+![Close-up of the molecular binding region](figures/supplementary_binding_site_closeup.png)
+
+This closer view shows the local atomic environment, including labelled atoms and bonds around the central molecular structure. It is useful for visually inspecting the binding-region representation; the screenshot alone does not establish specific residue contacts, binding strength, or ligand identity.

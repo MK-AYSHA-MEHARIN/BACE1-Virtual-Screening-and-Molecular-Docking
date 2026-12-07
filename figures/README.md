@@ -59,3 +59,19 @@ These are the original figure images extracted from the dissertation. Each image
 **Figure 13 — 2D interaction of BACE1 with ZINC000068205977**
 
 ![Figure 13 — 2D interaction of BACE1 with ZINC000068205977](figure_13_2d_protein_ligand_interaction.jpg)
+
+## Supplementary molecular visualizations
+
+These two additional PNG screenshots were supplied separately from the numbered dissertation figures. They are retained as supplementary project visuals. Their exact docking session and ligand identifier are not available, so they are not assigned a numbered dissertation figure or linked to a specific ZINC compound.
+
+### Supplementary view 1 — Overall BACE1 molecular structure
+
+![Overall BACE1 molecular structure](supplementary_bace1_structure_overview.png)
+
+This overview shows the full molecular model and provides context for the local region examined in the close-up below.
+
+### Supplementary view 2 — Close-up of the molecular binding region
+
+![Close-up of the molecular binding region](supplementary_binding_site_closeup.png)
+
+This image shows a closer atomic-level view with labelled atoms and bonds around the central molecular structure. It provides a visual record of the model representation; it does not, by itself, confirm the ligand identity or quantify binding interactions.
