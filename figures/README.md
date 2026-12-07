@@ -64,9 +64,9 @@ These are the original figure images extracted from the dissertation. Each image
 
 These two additional PNG screenshots were supplied separately from the numbered dissertation figures. They are retained as supplementary project visuals. Their exact docking session and ligand identifier are not available, so they are not assigned a numbered dissertation figure or linked to a specific ZINC compound.
 
-### Supplementary view 1 — Overall BACE1 molecular structure
+### Supplementary view 1 — Overall protein structure view
 
-![Overall BACE1 molecular structure](supplementary_bace1_structure_overview.png)
+![Overall protein structure view](supplementary_protein_structure_overview.png)
 
 This overview shows the full molecular model and provides context for the local region examined in the close-up below.
 

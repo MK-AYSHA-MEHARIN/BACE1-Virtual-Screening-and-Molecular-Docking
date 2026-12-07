@@ -132,9 +132,9 @@ See the dissertation's abstract and methods/results sections for the source of t
 
 These two additional PNG screenshots were supplied separately from the numbered dissertation figures. They are retained as supplementary project visuals and displayed at their original PNG resolution. The exact docking session and ligand identifier are not available in the image files, so no specific compound is attributed to them.
 
-### Supplementary view 1 — Overall BACE1 molecular structure
+### Supplementary view 1 — Overall protein structure view
 
-![Overall BACE1 molecular structure](figures/supplementary_bace1_structure_overview.png)
+![Overall protein structure view](figures/supplementary_protein_structure_overview.png)
 
 This overview shows the molecular model in a full-structure view. It provides context for the overall arrangement of the protein model and the location of the region examined more closely in the following image.
 
